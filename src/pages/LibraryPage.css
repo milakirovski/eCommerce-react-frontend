@@ -1,0 +1,75 @@
+.library-subtitle {
+  color: #888;
+  margin-bottom: 1.5rem;
+}
+
+.library-empty {
+  text-align: center;
+  padding: 3rem;
+  color: #888;
+}
+
+.btn-primary-link {
+  display: inline-block;
+  background: #e94560;
+  color: #fff;
+  padding: 0.65rem 1.5rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 1rem;
+  transition: background 0.2s;
+}
+
+.btn-primary-link:hover {
+  background: #c73652;
+}
+
+.library-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 700px;
+}
+
+.library-item {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.library-item-info {
+  flex: 1;
+}
+
+.library-item-info h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 0.25rem;
+}
+
+.library-item-info p {
+  font-size: 0.85rem;
+  color: #777;
+}
+
+.library-download-btn {
+  background: #1a1a2e;
+  color: #fff;
+  padding: 0.55rem 1.25rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+
+.library-download-btn:hover {
+  background: #e94560;
+}

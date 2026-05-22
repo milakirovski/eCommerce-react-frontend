@@ -1,0 +1,53 @@
+.order-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: 700px;
+}
+
+.order-row {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.order-row-id {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.order-row-id a {
+  font-weight: 700;
+  color: #1a1a2e;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.order-row-id a:hover {
+  color: #e94560;
+}
+
+.order-status {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.order-row-meta {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  font-size: 0.875rem;
+  color: #666;
+}
+
+.order-row-total {
+  font-weight: 700;
+  color: #1a1a2e;
+}

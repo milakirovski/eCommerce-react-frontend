@@ -1,0 +1,112 @@
+.back-link {
+  display: inline-block;
+  color: #e94560;
+  text-decoration: none;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.order-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.order-detail-section {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+.order-detail-section.full-width {
+  grid-column: 1 / -1;
+}
+
+.order-detail-section h2 {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.05em;
+}
+
+.order-detail-status {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.status-paid { color: #1565c0; }
+.status-shipped { color: #2e7d32; }
+.status-refunded { color: #c62828; }
+.status-created { color: #888; }
+
+.order-detail-date {
+  font-size: 0.85rem;
+  color: #888;
+  margin-top: 0.25rem;
+}
+
+address {
+  font-style: normal;
+  font-size: 0.9rem;
+  color: #444;
+  line-height: 1.7;
+}
+
+.order-detail-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.order-detail-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.order-detail-item a {
+  color: #1a1a2e;
+  text-decoration: none;
+}
+
+.order-detail-item a:hover {
+  color: #e94560;
+}
+
+.order-detail-totals {
+  max-width: 300px;
+  margin-left: auto;
+}
+
+.totals-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.875rem;
+  color: #555;
+  padding: 0.4rem 0;
+}
+
+.totals-row.total {
+  font-weight: 700;
+  font-size: 1rem;
+  color: #1a1a2e;
+  border-top: 1px solid #ddd;
+  margin-top: 0.25rem;
+  padding-top: 0.5rem;
+}
+
+@media (max-width: 600px) {
+  .order-detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
