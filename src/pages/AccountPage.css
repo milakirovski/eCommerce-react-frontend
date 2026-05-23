@@ -86,3 +86,94 @@
   padding: 0.6rem 0.9rem;
   font-size: 0.875rem;
 }
+
+.account-orders {
+  margin-top: 2rem;
+  max-width: 700px;
+}
+
+.account-orders-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.account-orders-header h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.account-orders-header a {
+  font-size: 0.85rem;
+  color: #e94560;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.account-orders-header a:hover {
+  text-decoration: underline;
+}
+
+.orders-status {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.orders-error {
+  color: #c62828;
+}
+
+.account-order-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.account-order-row {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.account-order-id {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.account-order-id a {
+  font-weight: 700;
+  color: #1a1a2e;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.account-order-id a:hover {
+  color: #e94560;
+}
+
+.account-order-status {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.account-order-meta {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  font-size: 0.875rem;
+  color: #666;
+}
+
+.account-order-total {
+  font-weight: 700;
+  color: #1a1a2e;
+}
